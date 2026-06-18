@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large raw source data (keep the small generated CSVs the dashboard reads,
+# but don't commit the original multi-hundred-MB Olist source files)
+data/raw/
+*.zip
