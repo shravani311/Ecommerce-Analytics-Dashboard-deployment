@@ -4,7 +4,7 @@ An interactive Streamlit dashboard built on the Olist e-commerce dataset, coveri
 revenue analysis, sales forecasting, RFM-based customer segmentation, and customer lifetime
 value (CLV).
 
-**Live demo:** _add your Streamlit Cloud link here after deploying_
+**Live demo:** https://ecommerce-analytics-dashboard-deployment-e2s5qh8hws7wrdh2hprkj.streamlit.app/
 
 ## What's inside
 
